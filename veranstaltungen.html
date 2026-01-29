@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aktuelle Veranstaltungen in Ahrensfelde | mein-ahrensfelde.de</title>
+    <meta name="description" content="Alle aktuellen Veranstaltungen, Feste, Märkte und Termine in Ahrensfelde. Lokal, aktuell und übersichtlich auf mein-ahrensfelde.de.">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: sans-serif; background-color: #FFF5E5; }
+        header {
+            background: linear-gradient(90deg, #D17F3A, #EAA76D, #F5C88F);
+            color: white;
+            padding: 1rem;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 50;
+        }
+        .header-top { display: flex; justify-content: space-between; align-items: center; }
+        .header-bottom { margin-top: 0.5rem; }
+        header h1 { margin: 0; font-size: 2rem; }
+        nav { display: flex; gap: 1rem; }
+        nav a { color: white; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        .login { background-color: rgba(255,255,255,0.2); padding: 0.3rem 0.6rem; border-radius: 5px; color: black; }
+        main { margin-top: 7rem; padding: 1rem; max-width: 1100px; margin-left: auto; margin-right: auto; }
+        section { background-color: #FFE4C4; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .event { background-color: #FFF5E5; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 1rem; }
+        footer { background-color: #D17F3A; color: white; padding: 1rem; text-align: center; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-top">
+        <h1>mein-ahrensfelde.de</h1>
+        <div class="login">Anmelden</div>
+    </div>
+    <div class="header-bottom">
+        <nav>
+            <a href="index.html">Startseite</a>
+            <a href="veranstaltungen.html">Veranstaltungen</a>
+            <a href="freizeit.html">Freizeitaktivitäten</a>
+            <a href="marktplatz.html">Marktplatz</a>
+            <a href="firmen.html">Firmen & Dienstleister</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <h2 class="text-3xl font-bold mb-4 text-orange-800">Aktuelle Veranstaltungen in Ahrensfelde</h2>
+    <p class="mb-6 text-orange-700">Hier findest du alle kommenden Veranstaltungen, Feste, Märkte und Termine aus Ahrensfelde – übersichtlich und lokal.</p>
+
+    <section>
+        <div class="event">
+            <h3 class="text-xl font-semibold text-orange-700">Flohmarkt im Dorfpark</h3>
+            <p><strong>Datum:</strong> Samstag, 12. Februar 2026</p>
+            <p><strong>Uhrzeit:</strong> 10:00 – 16:00 Uhr</p>
+            <p><strong>Ort:</strong> Dorfpark Ahrensfelde</p>
+            <p class="mt-2">Großer Flohmarkt für die ganze Familie mit regionalen Ständen.</p>
+        </div>
+
+        <div class="event">
+            <h3 class="text-xl font-semibold text-orange-700">Vereinsfest TSV Ahrensfelde</h3>
+            <p><strong>Datum:</strong> Sonntag, 20. Februar 2026</p>
+            <p><strong>Uhrzeit:</strong> 12:00 – 18:00 Uhr</p>
+            <p><strong>Ort:</strong> Sportplatz Ahrensfelde</p>
+            <p class="mt-2">Sport, Musik, Essen und Mitmachaktionen für Groß und Klein.</p>
+        </div>
+
+        <div class="event">
+            <h3 class="text-xl font-semibold text-orange-700">Kinder-Workshop: Malen & Basteln</h3>
+            <p><strong>Datum:</strong> Mittwoch, 23. Februar 2026</p>
+            <p><strong>Uhrzeit:</strong> 15:00 – 17:00 Uhr</p>
+            <p><strong>Ort:</strong> Gemeindehaus Ahrensfelde</p>
+            <p class="mt-2">Kreativer Nachmittag für Kinder ab 5 Jahren.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 mein-ahrensfelde.de · Veranstaltungen in Ahrensfelde
+</footer>
+
+</body>
+</html>

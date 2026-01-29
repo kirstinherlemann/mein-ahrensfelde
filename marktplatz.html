@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marktplatz Ahrensfelde | Kaufen, Verkaufen & Jobs | mein-ahrensfelde.de</title>
+    <meta name="description" content="Lokaler Marktplatz für Ahrensfelde: Kleinanzeigen, Jobs, Nachbarschaftshilfe, Tauschen & Verschenken – kostenlos und lokal.">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: sans-serif; background-color: #FFF5E5; }
+        header {
+            background: linear-gradient(90deg, #D17F3A, #EAA76D, #F5C88F);
+            color: white;
+            padding: 1rem;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 50;
+        }
+        .header-top { display: flex; justify-content: space-between; align-items: center; }
+        .header-bottom { margin-top: 0.5rem; }
+        header h1 { margin: 0; font-size: 2rem; }
+        nav { display: flex; gap: 1rem; }
+        nav a { color: white; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        .login { background-color: rgba(255,255,255,0.2); padding: 0.3rem 0.6rem; border-radius: 5px; color: black; }
+        main { margin-top: 7rem; padding: 1rem; max-width: 1100px; margin-left: auto; margin-right: auto; }
+        section { background-color: #FFE4C4; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .card { background-color: #FFF5E5; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 1rem; }
+        footer { background-color: #D17F3A; color: white; padding: 1rem; text-align: center; margin-top: 2rem; }
+        .badge { display: inline-block; background-color: #EAA76D; color: #000; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-top">
+        <h1>mein-ahrensfelde.de</h1>
+        <div class="login">Anmelden</div>
+    </div>
+    <div class="header-bottom">
+        <nav>
+            <a href="index.html">Startseite</a>
+            <a href="veranstaltungen.html">Veranstaltungen</a>
+            <a href="freizeit.html">Freizeitaktivitäten</a>
+            <a href="marktplatz.html">Marktplatz</a>
+            <a href="firmen.html">Firmen & Dienstleister</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <h2 class="text-3xl font-bold mb-4 text-orange-800">Marktplatz Ahrensfelde</h2>
+    <p class="mb-6 text-orange-700">Der lokale Marktplatz für Ahrensfelde. Hier kannst du Dinge kaufen, verkaufen, tauschen oder Hilfe anbieten – direkt aus der Nachbarschaft.</p>
+
+    <section>
+        <div class="card">
+            <span class="badge">Kleinanzeige</span>
+            <h3 class="text-xl font-semibold text-orange-700">Fahrrad zu verkaufen</h3>
+            <p><strong>Preis:</strong> 120 €</p>
+            <p><strong>Ort:</strong> Ahrensfelde</p>
+            <p class="mt-2">Gebrauchtes Cityrad, gut erhalten.</p>
+        </div>
+
+        <div class="card">
+            <span class="badge">Job</span>
+            <h3 class="text-xl font-semibold text-orange-700">Aushilfe im Hofladen gesucht</h3>
+            <p><strong>Arbeitszeit:</strong> Teilzeit</p>
+            <p><strong>Ort:</strong> Ahrensfelde</p>
+            <p class="mt-2">Freundliche Unterstützung an Wochenenden gesucht.</p>
+        </div>
+
+        <div class="card">
+            <span class="badge">Nachbarschaftshilfe</span>
+            <h3 class="text-xl font-semibold text-orange-700">Gartenhilfe angeboten</h3>
+            <p><strong>Art:</strong> Hilfe</p>
+            <p><strong>Ort:</strong> Ahrensfelde</p>
+            <p class="mt-2">Unterstützung beim Heckenschneiden und Aufräumen.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 mein-ahrensfelde.de · Marktplatz Ahrensfelde
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mein-ahrensfelde.de – Das lokale Portal für Ahrensfelde</title>
+    <meta name="description" content="mein-ahrensfelde.de bündelt Veranstaltungen, Freizeit, Marktplatz und Firmen aus Ahrensfelde – lokal, aktuell und übersichtlich.">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: sans-serif; background-color: #FFF5E5; }
+        header {
+            background: linear-gradient(90deg, #D17F3A, #EAA76D, #F5C88F);
+            color: white;
+            padding: 1rem;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 50;
+        }
+        .header-top { display: flex; justify-content: space-between; align-items: center; }
+        .header-bottom { margin-top: 0.5rem; }
+        header h1 { margin: 0; font-size: 2rem; }
+        nav { display: flex; gap: 1rem; }
+        nav a { color: white; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        .login { background-color: rgba(255,255,255,0.2); padding: 0.3rem 0.6rem; border-radius: 5px; color: black; }
+        main { margin-top: 7rem; padding: 1rem; max-width: 1100px; margin-left: auto; margin-right: auto; }
+        section { background-color: #FFE4C4; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        .card { background-color: #FFF5E5; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        footer { background-color: #D17F3A; color: white; padding: 1rem; text-align: center; margin-top: 2rem; }
+        .cta { display:inline-block; margin-top:1rem; background:#D17F3A; color:white; padding:0.5rem 1rem; border-radius:6px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-top">
+        <h1>mein-ahrensfelde.de</h1>
+        <div class="login">Anmelden</div>
+    </div>
+    <div class="header-bottom">
+        <nav>
+            <a href="index.html">Startseite</a>
+            <a href="veranstaltungen.html">Veranstaltungen</a>
+            <a href="freizeit.html">Freizeitaktivitäten</a>
+            <a href="marktplatz.html">Marktplatz</a>
+            <a href="firmen.html">Firmen & Dienstleister</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- Intro -->
+    <section>
+        <h2 class="text-3xl font-bold text-orange-800">Willkommen auf mein-ahrensfelde.de</h2>
+        <p class="mt-2 text-orange-700">Das zentrale Portal für alles, was in Ahrensfelde passiert: Veranstaltungen, Freizeitideen, lokaler Marktplatz und Unternehmen vor Ort.</p>
+    </section>
+
+    <!-- Veranstaltungen Teaser -->
+    <section>
+        <h3 class="text-2xl font-bold text-orange-800">Aktuelle Veranstaltungen</h3>
+        <div class="grid md:grid-cols-3 gap-4 mt-4">
+            <div class="card">Flohmarkt im Dorfpark</div>
+            <div class="card">Vereinsfest TSV Ahrensfelde</div>
+            <div class="card">Kinder-Workshop</div>
+        </div>
+        <a class="cta" href="veranstaltungen.html">Alle Veranstaltungen ansehen →</a>
+    </section>
+
+    <!-- Freizeit Teaser -->
+    <section>
+        <h3 class="text-2xl font-bold text-orange-800">Freizeitaktivitäten</h3>
+        <div class="grid md:grid-cols-3 gap-4 mt-4">
+            <div class="card">Spaziergänge & Natur</div>
+            <div class="card">Spielplätze</div>
+            <div class="card">Kulturangebote</div>
+        </div>
+        <a class="cta" href="freizeit.html">Freizeit entdecken →</a>
+    </section>
+
+    <!-- Marktplatz Teaser -->
+    <section>
+        <h3 class="text-2xl font-bold text-orange-800">Marktplatz</h3>
+        <div class="grid md:grid-cols-3 gap-4 mt-4">
+            <div class="card">Fahrrad zu verkaufen</div>
+            <div class="card">Job im Hofladen</div>
+            <div class="card">Gartenhilfe</div>
+        </div>
+        <a class="cta" href="marktplatz.html">Zum Marktplatz →</a>
+    </section>
+
+    <!-- Firmen Teaser -->
+    <section>
+        <h3 class="text-2xl font-bold text-orange-800">Firmen & Dienstleister</h3>
+        <div class="grid md:grid-cols-3 gap-4 mt-4">
+            <div class="card">Malerbetrieb Müller</div>
+            <div class="card">Physiotherapie</div>
+            <div class="card">TSV Ahrensfelde</div>
+        </div>
+        <a class="cta" href="firmen.html">Alle Firmen anzeigen →</a>
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2026 mein-ahrensfelde.de · Das lokale Portal für Ahrensfelde<br>
+    <a href="impressum.html" class="underline">Impressum</a> · 
+    <a href="datenschutz.html" class="underline">Datenschutz</a>
+</footer>
+
+</body>
+</html>
